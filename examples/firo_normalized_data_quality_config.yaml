@@ -14,7 +14,7 @@ data_quality:
   block_on_critical: false
   allow_leakage_override: false
   default_source_reliability: 0.8
-  source_score_weight: 0.15
+  source_score_weight: 0.0
   source_reliability:
     firo: 0.9
     unknown: 0.6

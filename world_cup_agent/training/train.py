@@ -100,6 +100,8 @@ def _train_core(rows: list[dict[str, Any]], config: dict[str, Any]) -> dict[str,
     calibration_config = config.get("calibration", {})
 
     include_market_features = bool(model_config.get("include_market_features", False))
+    feature_set = str(model_config.get("feature_set", "default"))
+    include_closing_market_features = bool(model_config.get("include_closing_market_features", False))
     splits = time_split(
         rows,
         train_until=str(training_config["train_until"]),
@@ -112,9 +114,24 @@ def _train_core(rows: list[dict[str, Any]], config: dict[str, Any]) -> dict[str,
     test_rows = splits["test"]
     _validate_splits(train_rows, validation_rows, test_rows)
 
-    x_train, feature_names = rows_to_matrix(train_rows, include_market_features=include_market_features)
-    x_validation, _ = rows_to_matrix(validation_rows, include_market_features=include_market_features)
-    x_test, _ = rows_to_matrix(test_rows, include_market_features=include_market_features)
+    x_train, feature_names = rows_to_matrix(
+        train_rows,
+        include_market_features=include_market_features,
+        feature_set=feature_set,
+        include_closing_market_features=include_closing_market_features,
+    )
+    x_validation, _ = rows_to_matrix(
+        validation_rows,
+        include_market_features=include_market_features,
+        feature_set=feature_set,
+        include_closing_market_features=include_closing_market_features,
+    )
+    x_test, _ = rows_to_matrix(
+        test_rows,
+        include_market_features=include_market_features,
+        feature_set=feature_set,
+        include_closing_market_features=include_closing_market_features,
+    )
 
     y_train = labels(train_rows)
     y_validation = labels(validation_rows)
@@ -157,12 +174,16 @@ def _train_core(rows: list[dict[str, Any]], config: dict[str, Any]) -> dict[str,
         pipeline=pipeline,
         feature_names=feature_names,
         include_market_features=include_market_features,
+        feature_set=feature_set,
+        include_closing_market_features=include_closing_market_features,
         calibrator=calibrator,
         metadata={
-            "version": "version2_baseline",
+            "version": str(model_config.get("version", "version2_baseline")),
             "model_type": "multinomial_logistic_regression",
             "calibration_method": calibrator.method,
+            "feature_set": feature_set,
             "include_market_features": include_market_features,
+            "include_closing_market_features": include_closing_market_features,
             "train_until": training_config["train_until"],
             "validation_until": training_config["validation_until"],
             "test_after": training_config["test_after"],
@@ -181,7 +202,12 @@ def _train_core(rows: list[dict[str, Any]], config: dict[str, Any]) -> dict[str,
             "validation": class_distribution(validation_rows),
             "test": class_distribution(test_rows),
         },
-        "missing_values": missing_value_stats(rows, include_market_features=include_market_features),
+        "missing_values": missing_value_stats(
+            rows,
+            include_market_features=include_market_features,
+            feature_set=feature_set,
+            include_closing_market_features=include_closing_market_features,
+        ),
         "raw_metrics": {
             "train": evaluate_probabilities(y_train, _predict_probability_dicts(pipeline, x_train)),
             **raw_metrics,

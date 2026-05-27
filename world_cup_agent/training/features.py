@@ -3,6 +3,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from world_cup_agent.integrations.firo.features import build_firo_feature_row
+
 
 BASE_NUMERIC_FEATURES = (
     "home_elo",
@@ -68,6 +70,39 @@ DEFAULT_FEATURE_NAMES = (
     "away_lineup_strength",
 )
 
+FIRO_NATIVE_BASE_FEATURE_NAMES = (
+    "home_implied_prob_open",
+    "draw_implied_prob_open",
+    "away_implied_prob_open",
+    "odds_overround_open",
+    "odds_payout_rate_open",
+    "home_recent_points_per_match",
+    "away_recent_points_per_match",
+    "recent_points_diff",
+    "home_standing_points",
+    "away_standing_points",
+    "standing_points_diff",
+    "home_standing_rank",
+    "away_standing_rank",
+    "standing_rank_diff",
+    "home_injury_score",
+    "away_injury_score",
+    "injury_score_diff",
+    "match_month",
+    "match_day_of_week",
+)
+
+FIRO_NATIVE_CLOSING_MARKET_FEATURE_NAMES = (
+    "home_odds_change",
+    "draw_odds_change",
+    "away_odds_change",
+    "home_odds_change_pct",
+    "draw_odds_change_pct",
+    "away_odds_change_pct",
+)
+
+FIRO_NATIVE_FEATURE_NAMES = FIRO_NATIVE_BASE_FEATURE_NAMES
+
 
 def build_feature_row(row: dict[str, Any], include_market_features: bool = False) -> dict[str, float | None]:
     home_team_value = _to_float_or_none(row.get("home_team_value"))
@@ -96,7 +131,45 @@ def build_feature_row(row: dict[str, Any], include_market_features: bool = False
     return features
 
 
-def feature_names(include_market_features: bool = False) -> list[str]:
+def build_firo_native_feature_row(
+    row: dict[str, Any],
+    include_closing_market_features: bool = False,
+) -> dict[str, float | None]:
+    derived = build_firo_feature_row(row)
+    features: dict[str, float | None] = {
+        "home_recent_points_per_match": _to_float_or_none(row.get("home_recent_points_per_match")),
+        "away_recent_points_per_match": _to_float_or_none(row.get("away_recent_points_per_match")),
+        "home_standing_points": _to_float_or_none(row.get("home_standing_points")),
+        "away_standing_points": _to_float_or_none(row.get("away_standing_points")),
+        "home_standing_rank": _to_float_or_none(row.get("home_standing_rank")),
+        "away_standing_rank": _to_float_or_none(row.get("away_standing_rank")),
+        "home_injury_score": _to_float_or_none(row.get("home_injury_score")),
+        "away_injury_score": _to_float_or_none(row.get("away_injury_score")),
+    }
+    for feature in FIRO_NATIVE_BASE_FEATURE_NAMES:
+        if feature not in features:
+            features[feature] = derived.get(feature)
+
+    if include_closing_market_features:
+        for feature in FIRO_NATIVE_CLOSING_MARKET_FEATURE_NAMES:
+            features[feature] = derived.get(feature)
+
+    return features
+
+
+def feature_names(
+    include_market_features: bool = False,
+    feature_set: str = "default",
+    include_closing_market_features: bool = False,
+) -> list[str]:
+    if feature_set == "firo_native":
+        names = list(FIRO_NATIVE_FEATURE_NAMES)
+        if include_closing_market_features:
+            names.extend(FIRO_NATIVE_CLOSING_MARKET_FEATURE_NAMES)
+        return names
+    if feature_set != "default":
+        raise ValueError(f"Unknown feature_set {feature_set!r}")
+
     names = list(DEFAULT_FEATURE_NAMES)
     if include_market_features:
         names.extend(MARKET_FEATURES)
@@ -106,11 +179,23 @@ def feature_names(include_market_features: bool = False) -> list[str]:
 def rows_to_matrix(
     rows: list[dict[str, Any]],
     include_market_features: bool = False,
+    feature_set: str = "default",
+    include_closing_market_features: bool = False,
 ) -> tuple[list[list[float | None]], list[str]]:
-    names = feature_names(include_market_features)
+    names = feature_names(
+        include_market_features=include_market_features,
+        feature_set=feature_set,
+        include_closing_market_features=include_closing_market_features,
+    )
     matrix = []
     for row in rows:
-        features = build_feature_row(row, include_market_features=include_market_features)
+        if feature_set == "firo_native":
+            features = build_firo_native_feature_row(
+                row,
+                include_closing_market_features=include_closing_market_features,
+            )
+        else:
+            features = build_feature_row(row, include_market_features=include_market_features)
         matrix.append([features[name] for name in names])
     return matrix, names
 

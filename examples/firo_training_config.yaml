@@ -1,0 +1,62 @@
+inputs:
+  historical_matches: data/processed/firo_historical_matches.csv
+
+outputs:
+  model_path: artifacts/models/version3_3_firo_native_baseline.joblib
+  reports_dir: artifacts/reports/version3_3
+
+training:
+  train_until: 2021-12-31
+  validation_until: 2023-12-31
+  test_after: 2024-01-01
+
+model:
+  type: multinomial_logistic_regression
+  version: version3_3_firo_native
+  feature_set: firo_native
+  imputer_strategy: median
+  include_market_features: true
+  include_closing_market_features: false
+  max_iter: 1000
+  random_state: 42
+
+calibration:
+  method: sigmoid
+
+data_quality:
+  enabled: true
+  min_quality_score: 80
+  exclude_critical: true
+  include_market_features: true
+  require_timestamps: false
+  block_on_critical: true
+  allow_leakage_override: false
+  default_source_reliability: 0.6
+  source_score_weight: 0.0
+  filter_training_data: true
+  compare_full_vs_high_quality: false
+  required_fields:
+    - match_id
+    - match_date
+    - competition
+    - season
+    - home_team
+    - away_team
+    - neutral_site
+    - home_goals
+    - away_goals
+  source_reliability:
+    firo: 0.9
+    official: 1.0
+    fifa: 0.95
+    club_site: 0.9
+    odds_api: 0.9
+    transfermarkt: 0.8
+    unknown: 0.6
+  timestamp_fields:
+    home_elo: home_elo_timestamp
+    away_elo: away_elo_timestamp
+    odds: odds_timestamp
+    lineup: lineup_timestamp
+    injury: injury_timestamp
+    news: news_timestamp

@@ -63,6 +63,27 @@ class FiroNormalizeTest(unittest.TestCase):
             self.assertEqual(result["counts"]["injuries.csv"], 0)
             self.assertEqual(result["counts"]["match_features.csv"], 1)
 
+    def test_injury_score_is_normalized_to_zero_one_range(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            raw_dir = Path(tmp_dir) / "raw"
+            output_dir = Path(tmp_dir) / "normalized"
+            raw_dir.mkdir()
+            _write_json(
+                raw_dir / "firo_football_info.json",
+                _football_info_payload(
+                    injuries=[
+                        {"teamType": "home", "isInjured": "1"},
+                        {"teamType": "home", "isInjured": "1"},
+                        {"teamType": "away", "isInjured": "1"},
+                    ]
+                ),
+            )
+
+            normalize_firo_raw(raw_dir, output_dir)
+            features_text = (output_dir / "match_features.csv").read_text(encoding="utf-8-sig")
+
+            self.assertIn("0.181818,0.090909", features_text)
+
     def test_text_match_results_generates_result_label(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             raw_dir = Path(tmp_dir) / "raw"

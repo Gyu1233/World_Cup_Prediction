@@ -1,0 +1,44 @@
+provider:
+  name: firo
+  base_url: "https://www.firoapi.com"
+  auth:
+    type: rsa_sha256_headers
+    api_key_env: FIRO_API_KEY
+    private_key_env: FIRO_PRIVATE_KEY
+    api_key_header: X-API-Key
+    timestamp_header: X-Timestamp
+    signature_header: X-Signature
+
+start_date: 2026-04-28
+end_date: 2026-05-26
+max_api_calls: 235
+max_matches: 999
+
+raw_output_dir: data/raw/firo_limited_sample
+normalized_output_dir: data/normalized/firo_limited_sample
+processed_output: data/processed/firo_limited_historical_matches.csv
+reports_dir: artifacts/reports/version3_3_limited_sample
+training_config: examples/firo_limited_training_config.yaml
+
+endpoints:
+  match_list:
+    name: firo_limited_all_list
+    method: GET
+    path: /firo/sports-lottery/all-list
+    date_param: date
+  match_results:
+    name: firo_limited_match_results
+    method: GET
+    path: /firo/text/match-results
+    start_date_param: startDate
+    end_date_param: endDate
+  odds:
+    name: firo_limited_odds
+    method: GET
+    path: /firo/sports-lottery/odds
+    match_id_param: matchId
+  football_info:
+    name: firo_limited_football_info
+    method: GET
+    path: /firo/sports-lottery/football-info
+    match_id_param: matchId

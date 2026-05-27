@@ -175,6 +175,87 @@ python -m world_cup_agent.data_quality.audit --config examples/firo_normalized_d
 - `results.csv` 是赛后标签，不能进入赛前特征
 - `odds_snapshots.csv` 后续可用于市场隐含概率、CLV 和赔率波动分析
 
+## Version 3.2: Firo Historical Training Dataset
+
+Version 3.2 does not call any API. It only uses local files already produced by Version 3.0 and Version 3.1 under `data/raw/` and `data/normalized/firo/`.
+
+The build step assembles normalized Firo CSV files into `data/processed/firo_historical_matches.csv`, which is compatible with the existing historical training pipeline. `results.csv` is used only for training labels (`home_goals` and `away_goals`) and is not copied as a pre-match feature. `odds_snapshots.csv` contributes only `market_type = 1x2` odds: the earliest `observed_at` row per `match_id + outcome` becomes open odds, and the latest row becomes close odds.
+
+Run the 3.2 chain locally:
+
+```powershell
+python -m world_cup_agent.integrations.firo.cli --raw-dir data/raw --output-dir data/normalized/firo
+python -m world_cup_agent.integrations.firo.build_training_dataset --input-dir data/normalized/firo --output data/processed/firo_historical_matches.csv
+python -m world_cup_agent.training.train --config examples/firo_training_config.yaml
+```
+
+For very small local samples, the dataset build and data quality audit may be the useful validation step even when the train/validation/test split is too small to fit a model.
+
+Limited historical Firo sampling is protected by an API budget manifest. It reuses existing raw files by default and only refetches them with `--refresh`:
+
+```powershell
+python -m world_cup_agent.integrations.firo.fetch_limited_sample --config examples/firo_limited_historical_sample_config.yaml
+```
+
+The run writes raw files under `data/raw/firo_limited_sample/`, normalized CSV under `data/normalized/firo_limited_sample/`, the processed training table at `data/processed/firo_limited_historical_matches.csv`, and a run report at `artifacts/reports/version3_3_limited_sample/sample_run_report.md`.
+
+## Version 3.3: Firo-native Feature Training
+
+Version 3.3 promotes the Firo-specific feature path to the current baseline. The model no longer depends on mostly missing ideal football fields such as Elo, FIFA rank, team value, xG, rest days, or lineup strength. Instead, `model.feature_set: firo_native` trains on fields that are available from the current Firo data flow:
+
+- open 1x2 implied probabilities
+- odds overround and payout rate
+- recent points per match and recent points diff
+- standing points/rank and standing diffs
+- normalized injury scores and injury diff
+- match month and day of week
+
+Closing odds and odds-change features are still written to the training table for analysis, but are disabled by default through:
+
+```yaml
+model:
+  feature_set: firo_native
+  include_closing_market_features: false
+```
+
+The limited Firo sample pipeline now prioritizes missing detail data for validation/test matches before spending budget on additional training-period matches. This is important because the full Firo-native model is sensitive to uneven `football-info` coverage across train, validation, and test splits.
+
+Rebuild the local 3.3 dataset and train without refreshing API data:
+
+```powershell
+python -m world_cup_agent.integrations.firo.cli --raw-dir data/raw/firo_limited_sample --output-dir data/normalized/firo_limited_sample --batch-sample
+python -m world_cup_agent.integrations.firo.build_training_dataset --input-dir data/normalized/firo_limited_sample --output data/processed/firo_limited_historical_matches.csv
+python -m world_cup_agent.training.train --config examples/firo_limited_training_config.yaml
+```
+
+Current local 3.3 sample summary after the latest cached detail import:
+
+- normalized odds snapshots: 8,985
+- normalized match feature rows: 217
+- normalized injury rows: 1,114
+- processed training rows: 401
+- feature set: `firo_native`
+- closing market features: disabled
+
+Split-level detail coverage:
+
+| split | rows | open odds | recent | standing | injury |
+|---|---:|---:|---:|---:|---:|
+| train | 213 | 95.77% | 46.95% | 46.48% | 46.95% |
+| validation | 95 | 94.74% | 98.95% | 95.79% | 100.00% |
+| test | 93 | 97.85% | 23.66% | 20.43% | 23.66% |
+
+Latest 3.3 model metrics:
+
+| metric | validation | test |
+|---|---:|---:|
+| raw accuracy | 0.4211 | 0.4194 |
+| raw log loss | 1.115463 | 1.096096 |
+| calibrated accuracy | 0.5263 | 0.5484 |
+| calibrated log loss | 1.028866 | 1.019702 |
+
+Interpretation: Version 3.3 is a cleaner Firo-native baseline, but it is still data-limited. Validation detail coverage is now strong, while train and test detail coverage remain uneven, so the full native model should not be treated as betting-ready. Use it as a reproducible baseline for the next data collection pass.
+
 ## 示例输入
 
 `examples/` 下包含 demo 配置和样例数据：

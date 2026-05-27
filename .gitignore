@@ -24,4 +24,7 @@ reports/predictions.csv
 data/raw/*.json
 data/raw/*.html
 data/raw/*.txt
+data/raw/**/*.json
+data/raw/**/*.html
+data/raw/**/*.txt
 !data/raw/.gitkeep

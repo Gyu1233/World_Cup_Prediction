@@ -59,6 +59,168 @@ def normalize_firo_raw(raw_dir: str | Path, output_dir: str | Path) -> dict[str,
     return {"paths": paths, "counts": counts}
 
 
+def normalize_firo_sample_batch(raw_dir: str | Path, output_dir: str | Path) -> dict[str, Any]:
+    """Normalize a limited historical sample directory with many raw files.
+
+    This keeps the Version 3.1 fixed-file flow intact while supporting files
+    such as all_list_YYYY-MM-DD.json, odds_MATCHID.json, and results_DATE.json.
+    """
+
+    raw_path = Path(raw_dir)
+    output_path = Path(output_dir)
+    output_path.mkdir(parents=True, exist_ok=True)
+
+    batch_payloads = _load_batch_payloads(raw_path)
+    matches = normalize_batch_matches(batch_payloads)
+    odds_snapshots = normalize_batch_odds_snapshots(batch_payloads)
+    match_features = normalize_batch_match_features(batch_payloads)
+    injuries = normalize_batch_injuries(batch_payloads)
+    results = normalize_batch_results(batch_payloads)
+    source_metadata = normalize_batch_source_metadata(raw_path)
+
+    outputs = {
+        "matches.csv": (MATCH_FIELDS, matches),
+        "odds_snapshots.csv": (ODDS_SNAPSHOT_FIELDS, odds_snapshots),
+        "match_features.csv": (MATCH_FEATURE_FIELDS, match_features),
+        "injuries.csv": (INJURY_FIELDS, injuries),
+        "results.csv": (RESULT_FIELDS, results),
+        "source_metadata.csv": (SOURCE_METADATA_FIELDS, source_metadata),
+    }
+
+    paths: dict[str, str] = {}
+    counts: dict[str, int] = {}
+    for filename, (fieldnames, rows) in outputs.items():
+        target = output_path / filename
+        _write_csv(target, fieldnames, rows)
+        paths[filename] = str(target)
+        counts[filename] = len(rows)
+
+    return {"paths": paths, "counts": counts}
+
+
+def normalize_batch_matches(batch_payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows_by_match: dict[str, dict[str, Any]] = {}
+    for item in batch_payloads:
+        filename = item["path"].name
+        if not (filename.startswith("all_list_") or filename.startswith("list_")):
+            continue
+        for raw_item in _data_list(item["payload"]):
+            match_main = raw_item.get("matchMain") or {}
+            row = _match_row(match_main, item["source"])
+            if row["external_match_id"]:
+                rows_by_match[row["external_match_id"]] = row
+    return list(rows_by_match.values())
+
+
+def normalize_batch_odds_snapshots(batch_payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    for item in batch_payloads:
+        filename = item["path"].name
+        payload = item["payload"]
+        source = item["source"]
+        if filename.startswith("all_list_") or filename.startswith("list_"):
+            for raw_item in _data_list(payload):
+                match_main = raw_item.get("matchMain") or {}
+                external_match_id = _string(match_main.get("matchId"))
+                for odds in raw_item.get("matchOddsList") or []:
+                    rows.extend(_expand_1x2_odds(external_match_id, odds, source, is_live="1"))
+        elif filename.startswith("odds_"):
+            odds_data = _data_dict(payload)
+            external_match_id = _string(odds_data.get("matchId")) or _match_id_from_filename(filename, "odds_")
+            for odds in odds_data.get("hadOddsList") or []:
+                rows.extend(_expand_history_odds(external_match_id, odds, "HAD", "1x2", source))
+            for odds in odds_data.get("hhadOddsList") or []:
+                rows.extend(_expand_history_odds(external_match_id, odds, "HHAD", "handicap_1x2", source))
+    return rows
+
+
+def normalize_batch_match_features(batch_payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    for item in batch_payloads:
+        filename = item["path"].name
+        if not filename.startswith("football_info_"):
+            continue
+        data = _data_dict(item["payload"])
+        if not data:
+            continue
+        rows.append(_match_feature_row(data, item["source"], _match_id_from_filename(filename, "football_info_")))
+    return rows
+
+
+def normalize_batch_injuries(batch_payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    for item in batch_payloads:
+        filename = item["path"].name
+        if not filename.startswith("football_info_"):
+            continue
+        data = _data_dict(item["payload"])
+        external_match_id = _string(data.get("matchId")) or _match_id_from_filename(filename, "football_info_")
+        for injury in data.get("injuries") or []:
+            rows.append(
+                {
+                    "match_id": _internal_match_id(external_match_id),
+                    "external_match_id": external_match_id,
+                    "team_side": injury.get("teamType") or "unknown",
+                    "team_id": "",
+                    "player_name": injury.get("playerName", ""),
+                    "position": injury.get("position", ""),
+                    "jersey_number": injury.get("jerseyNumber", ""),
+                    "is_injured": _string(injury.get("isInjured")),
+                    "is_suspended": _string(injury.get("isSuspended")),
+                    "reason": injury.get("reason", ""),
+                    **_source_columns(item["source"]),
+                }
+            )
+    return rows
+
+
+def normalize_batch_results(batch_payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    for item in batch_payloads:
+        filename = item["path"].name
+        if not filename.startswith("results_"):
+            continue
+        data = _data_dict(item["payload"])
+        for result in data.get("results") or []:
+            home_goals, away_goals = _parse_score(result.get("sectionsNo999") or result.get("sectionsNo1"))
+            external_match_id = _string(result.get("matchId"))
+            rows.append(
+                {
+                    "external_match_id": external_match_id,
+                    "match_id": _internal_match_id(external_match_id),
+                    "match_date": result.get("matchDate", ""),
+                    "home_team": result.get("homeTeam") or result.get("allHomeTeam", ""),
+                    "away_team": result.get("awayTeam") or result.get("allAwayTeam", ""),
+                    "home_goals": "" if home_goals is None else home_goals,
+                    "away_goals": "" if away_goals is None else away_goals,
+                    "result": _result_label(home_goals, away_goals),
+                    "final_status": result.get("matchResultStatus", ""),
+                    **_source_columns(item["source"]),
+                }
+            )
+    return rows
+
+
+def normalize_batch_source_metadata(raw_dir: str | Path) -> list[dict[str, Any]]:
+    rows = []
+    for metadata_path in sorted(Path(raw_dir).glob("*.metadata.json")):
+        metadata = _load_json(metadata_path) or {}
+        rows.append(
+            {
+                "source": metadata.get("provider", FIRO_SOURCE),
+                "provider": metadata.get("provider", FIRO_SOURCE),
+                "endpoint": _endpoint_from_metadata(metadata),
+                "request_name": metadata.get("request_name", metadata_path.name.replace(".metadata.json", "")),
+                "status_code": metadata.get("status_code", ""),
+                "fetched_at": metadata.get("fetched_at", ""),
+                "content_type": metadata.get("content_type", ""),
+                "raw_output_path": metadata.get("raw_output_path", str(metadata_path).replace(".metadata.json", "")),
+                "profile_report_path": "",
+            }
+        )
+    return rows
+
+
 def normalize_matches(payloads: dict[str, dict[str, Any]], context: dict[str, Any]) -> list[dict[str, Any]]:
     rows_by_match: dict[str, dict[str, Any]] = {}
     for filename in ("firo_sports_lottery_list.json", "firo_sports_lottery_all_list.json"):
@@ -127,7 +289,8 @@ def normalize_match_features(payloads: dict[str, dict[str, Any]], context: dict[
     home_injuries = sum(1 for item in injuries if item.get("teamType") == "home" and _truthy(item.get("isInjured")))
     away_injuries = sum(1 for item in injuries if item.get("teamType") == "away" and _truthy(item.get("isInjured")))
 
-    # A simple, transparent pre-match proxy: injury_score is injury count.
+    # A simple, transparent pre-match proxy: injury_score is normalized
+    # against an 11-player starting side and capped to the [0, 1] quality range.
     # It is intentionally not mixed with post-match result fields.
     return [
         {
@@ -149,8 +312,8 @@ def normalize_match_features(payloads: dict[str, dict[str, Any]], context: dict[
             "away_recent_goals_for": "",
             "home_recent_goals_against": "",
             "away_recent_goals_against": "",
-            "home_injury_score": home_injuries,
-            "away_injury_score": away_injuries,
+            "home_injury_score": _injury_score(home_injuries),
+            "away_injury_score": _injury_score(away_injuries),
             "home_lineup_strength": "",
             "away_lineup_strength": "",
             "home_standing_points": _string(tables.get("homeTeamHomePoints")),
@@ -245,6 +408,42 @@ def _load_payloads(raw_dir: Path) -> dict[str, dict[str, Any]]:
     return payloads
 
 
+def _load_batch_payloads(raw_dir: Path) -> list[dict[str, Any]]:
+    payloads = []
+    patterns = ("all_list_*.json", "list_*.json", "odds_*.json", "football_info_*.json", "results_*.json")
+    for pattern in patterns:
+        for path in sorted(raw_dir.glob(pattern)):
+            if path.name.endswith(".metadata.json"):
+                continue
+            payload = _load_json(path)
+            if isinstance(payload, dict):
+                payloads.append({"path": path, "payload": payload, "source": _batch_context(path)})
+    return payloads
+
+
+def _batch_context(path: Path) -> dict[str, str]:
+    metadata = _load_json(path.with_suffix(path.suffix + ".metadata.json")) or {}
+    return {
+        "source": metadata.get("provider", FIRO_SOURCE),
+        "source_endpoint": _endpoint_from_metadata(metadata),
+        "fetched_at": metadata.get("fetched_at", ""),
+        "raw_payload_path": metadata.get("raw_output_path", str(path)),
+        "request_name": metadata.get("request_name", path.stem),
+    }
+
+
+def _endpoint_from_metadata(metadata: dict[str, Any]) -> str:
+    url = _string(metadata.get("url"))
+    if not url:
+        return ""
+    try:
+        from urllib.parse import urlparse
+
+        return urlparse(url).path
+    except ValueError:
+        return url
+
+
 def _build_context(raw_dir: Path, payloads: dict[str, dict[str, Any]]) -> dict[str, dict[str, str]]:
     context = {}
     for filename in payloads:
@@ -277,6 +476,44 @@ def _match_row(match_main: dict[str, Any], source: dict[str, str]) -> dict[str, 
         "away_team_id": _string(match_main.get("awayTeamId")),
         "neutral_site": "0",
         "status": match_main.get("matchStatus", ""),
+        **_source_columns(source),
+    }
+
+
+def _match_feature_row(data: dict[str, Any], source: dict[str, str], fallback_external_match_id: str = "") -> dict[str, Any]:
+    external_match_id = _string(data.get("matchId")) or fallback_external_match_id
+    feature = data.get("feature") or {}
+    tables = data.get("tables") or {}
+    injuries = data.get("injuries") or []
+    home_injuries = sum(1 for item in injuries if item.get("teamType") == "home" and _truthy(item.get("isInjured")))
+    away_injuries = sum(1 for item in injuries if item.get("teamType") == "away" and _truthy(item.get("isInjured")))
+    return {
+        "match_id": _internal_match_id(external_match_id),
+        "external_match_id": external_match_id,
+        "home_team_id": "",
+        "away_team_id": "",
+        "home_recent_points_per_match": _points_per_match(
+            feature.get("homeTeamHomeWins"),
+            feature.get("homeTeamHomeDraws"),
+            feature.get("homeTeamHomeLosses"),
+        ),
+        "away_recent_points_per_match": _points_per_match(
+            feature.get("awayTeamAwayWins"),
+            feature.get("awayTeamAwayDraws"),
+            feature.get("awayTeamAwayLosses"),
+        ),
+        "home_recent_goals_for": "",
+        "away_recent_goals_for": "",
+        "home_recent_goals_against": "",
+        "away_recent_goals_against": "",
+        "home_injury_score": _injury_score(home_injuries),
+        "away_injury_score": _injury_score(away_injuries),
+        "home_lineup_strength": "",
+        "away_lineup_strength": "",
+        "home_standing_points": _string(tables.get("homeTeamHomePoints")),
+        "away_standing_points": _string(tables.get("awayTeamAwayPoints")),
+        "home_standing_rank": _string(tables.get("homeTeamHomeRank")),
+        "away_standing_rank": _string(tables.get("awayTeamAwayRank")),
         **_source_columns(source),
     }
 
@@ -421,6 +658,10 @@ def _points_per_match(wins: Any, draws: Any, losses: Any) -> str:
     return f"{((win_value * 3) + draw_value) / total:.6f}"
 
 
+def _injury_score(injured_count: int) -> str:
+    return f"{min(max(injured_count, 0) / 11, 1.0):.6f}"
+
+
 def _parse_score(value: Any) -> tuple[int | None, int | None]:
     # Firo text results expose final scores as compact strings such as
     # sectionsNo999="2:1". In observed payloads the order is home:away.
@@ -447,6 +688,11 @@ def _result_label(home_goals: int | None, away_goals: int | None) -> str:
 
 def _internal_match_id(external_match_id: str) -> str:
     return f"firo_{external_match_id}" if external_match_id else ""
+
+
+def _match_id_from_filename(filename: str, prefix: str) -> str:
+    stem = Path(filename).stem
+    return stem.removeprefix(prefix)
 
 
 def _string(value: Any) -> str:

@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from world_cup_agent.data.normalize import OUTCOMES
-from world_cup_agent.training.features import build_feature_row
+from world_cup_agent.training.features import build_feature_row, build_firo_native_feature_row
 
 
 @dataclass
@@ -12,14 +12,22 @@ class TrainedProbabilityModel:
     pipeline: Any
     feature_names: list[str]
     include_market_features: bool = False
+    feature_set: str = "default"
+    include_closing_market_features: bool = False
     calibrator: Any = None
     metadata: dict[str, Any] = field(default_factory=dict)
 
     def predict_proba(self, match_features: dict[str, Any]) -> dict[str, float]:
-        feature_row = build_feature_row(
-            match_features,
-            include_market_features=self.include_market_features,
-        )
+        if self.feature_set == "firo_native":
+            feature_row = build_firo_native_feature_row(
+                match_features,
+                include_closing_market_features=self.include_closing_market_features,
+            )
+        else:
+            feature_row = build_feature_row(
+                match_features,
+                include_market_features=self.include_market_features,
+            )
         vector = [[feature_row.get(feature_name) for feature_name in self.feature_names]]
         raw_values = self.pipeline.predict_proba(vector)[0]
         classes = list(self.pipeline.named_steps["classifier"].classes_)

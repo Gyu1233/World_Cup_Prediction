@@ -6,7 +6,7 @@ from typing import Any
 
 from world_cup_agent.data.database import read_csv_rows
 from world_cup_agent.data.normalize import OUTCOMES
-from world_cup_agent.training.features import build_feature_row
+from world_cup_agent.training.features import build_feature_row, build_firo_native_feature_row
 
 
 def load_historical_matches(path: str) -> list[dict[str, Any]]:
@@ -61,14 +61,25 @@ def class_distribution(rows: list[dict[str, Any]]) -> dict[str, int]:
     return {outcome: counts.get(outcome, 0) for outcome in OUTCOMES}
 
 
-def missing_value_stats(rows: list[dict[str, Any]], include_market_features: bool = False) -> dict[str, dict[str, float]]:
+def missing_value_stats(
+    rows: list[dict[str, Any]],
+    include_market_features: bool = False,
+    feature_set: str = "default",
+    include_closing_market_features: bool = False,
+) -> dict[str, dict[str, float]]:
     total = len(rows)
     if total == 0:
         return {}
 
     counts: Counter[str] = Counter()
     for row in rows:
-        feature_row = build_feature_row(row, include_market_features=include_market_features)
+        if feature_set == "firo_native":
+            feature_row = build_firo_native_feature_row(
+                row,
+                include_closing_market_features=include_closing_market_features,
+            )
+        else:
+            feature_row = build_feature_row(row, include_market_features=include_market_features)
         for feature_name, value in feature_row.items():
             if value is None:
                 counts[feature_name] += 1
