@@ -1,0 +1,4 @@
+﻿match_id,external_match_id,team_side,team_id,player_name,position,jersey_number,is_injured,is_suspended,reason,source,source_endpoint,fetched_at,raw_payload_path
+firo_2039992,2039992,home,,E·兰基亚,前锋,9,True,False,,firo,/firo/sports-lottery/football-info,2026-05-27T06:50:33.040217+00:00,data\raw\firo_football_info.json
+firo_2039992,2039992,away,,Luiz Felipe,后卫,5,True,False,,firo,/firo/sports-lottery/football-info,2026-05-27T06:50:33.040217+00:00,data\raw\firo_football_info.json
+firo_2039992,2039992,away,,伊利亚斯 查库尔,前锋,12,True,False,,firo,/firo/sports-lottery/football-info,2026-05-27T06:50:33.040217+00:00,data\raw\firo_football_info.json

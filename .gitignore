@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+# Generated model and report artifacts. Recreate with training/backtest commands.
+artifacts/models/*.joblib
+artifacts/reports/*
+!artifacts/reports/api_profile_*.json
+!artifacts/reports/api_profile_*.md
+reports/backtest_v1/*
+
+# Legacy generated output from src/first_prediction.py.
+reports/predictions.csv
+
+# Raw API discovery payloads may contain provider-specific data.
+data/raw/*.json
+data/raw/*.html
+data/raw/*.txt
+!data/raw/.gitkeep

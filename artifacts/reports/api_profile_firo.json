@@ -1,0 +1,26 @@
+﻿{
+  "provider": "firo",
+  "input_file": "data\\raw\\firo_api_docs.json",
+  "metadata": {
+    "provider": "firo",
+    "request_name": "firo_api_docs",
+    "method": "GET",
+    "url": "https://www.firoapi.com/api-docs",
+    "status_code": 200,
+    "fetched_at": "2026-05-26T23:10:38.830987+00:00",
+    "elapsed_ms": 868.471,
+    "content_type": "text/html",
+    "raw_output_path": "data\\raw\\firo_api_docs.json",
+    "metadata_output_path": "data\\raw\\firo_api_docs.json.metadata.json",
+    "error": null
+  },
+  "is_json": false,
+  "top_level_shape": "non_json",
+  "notes": "Input is not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "fields": [],
+  "entity_summary": {},
+  "timing_summary": {},
+  "potential_model_features": [],
+  "label_only_fields": [],
+  "ambiguous_fields": []
+}

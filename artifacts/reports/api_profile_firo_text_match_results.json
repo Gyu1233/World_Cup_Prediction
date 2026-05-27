@@ -1,0 +1,1316 @@
+﻿{
+  "provider": "firo",
+  "input_file": "data\\raw\\firo_text_match_results.json",
+  "metadata": {
+    "provider": "firo",
+    "request_name": "firo_text_match_results",
+    "method": "GET",
+    "url": "https://www.firoapi.com/firo/text/match-results?startDate=2026-05-27&endDate=2026-05-27",
+    "status_code": 200,
+    "fetched_at": "2026-05-27T06:50:34.213039+00:00",
+    "elapsed_ms": 898.501,
+    "content_type": "application/json;charset=UTF-8",
+    "raw_output_path": "data\\raw\\firo_text_match_results.json",
+    "metadata_output_path": "data\\raw\\firo_text_match_results.json.metadata.json",
+    "error": null
+  },
+  "is_json": true,
+  "top_level_shape": "object",
+  "fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.endDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].a",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "3.35",
+        "4.85",
+        "",
+        "8.80",
+        "4.60"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].allAwayTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "托利马体育",
+        "科金博联",
+        "库斯科",
+        "时刻准备",
+        "米拉索尔"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].allHomeTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "大学生体育",
+        "蒙得维的亚国民",
+        "弗拉门戈",
+        "基多体育大学",
+        "拉努斯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].awayTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "托利马",
+        "科金博联",
+        "库斯科",
+        "时刻准备",
+        "米拉索尔"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].awayTeamId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1492,
+        2230,
+        1776,
+        2728,
+        2469
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].d",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2.60",
+        "3.55",
+        "",
+        "5.10",
+        "2.99"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].goalLine",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "-1",
+        "-1",
+        "-2",
+        "-1",
+        "-1"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].h",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2.24",
+        "1.56",
+        "",
+        "1.22",
+        "1.73"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].homeTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "大学体育",
+        "蒙国民",
+        "弗拉门戈",
+        "基多体大",
+        "拉努斯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].homeTeamId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1204,
+        633,
+        571,
+        625,
+        1092
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueNameAbbr",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "解放者杯",
+        "解放者杯",
+        "解放者杯",
+        "解放者杯",
+        "解放者杯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2039991,
+        2039990,
+        2039989,
+        2039988,
+        2039987
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchNum",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchNumStr",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "周二007",
+        "周二006",
+        "周二005",
+        "周二004",
+        "周二003"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchResultStatus",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].code",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "CRS",
+        "HAD",
+        "HAFU",
+        "HHAD",
+        "TTG"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].combination",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "D",
+        "D:D",
+        "A",
+        "0"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].combinationDesc",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "平",
+        "平平",
+        "(-1)负",
+        "0"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].goalLine",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "",
+        "",
+        "",
+        "-1",
+        ""
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7.5,
+        2.6,
+        3.4,
+        1.48,
+        7.5
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].oddsGoalLine",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].poolId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2190474,
+        2190509,
+        2190488,
+        2190476,
+        2190507
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].oddsResults[].poolTotals",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 34,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].poolStatus",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "Payout",
+        "Payout",
+        "",
+        "Payout",
+        "Payout"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].sectionsNo1",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "1:0",
+        "0:0",
+        "1:2",
+        "1:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].sectionsNo999",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "1:0",
+        "3:0",
+        "3:2",
+        "1:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].winFlag",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "D",
+        "H",
+        "",
+        "H",
+        "H"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.startDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864634939
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "entity_summary": {
+    "unknown": 4,
+    "match": 3,
+    "result": 23,
+    "odds": 11,
+    "player": 1
+  },
+  "timing_summary": {
+    "ambiguous": 8,
+    "post_match": 34
+  },
+  "potential_model_features": [],
+  "label_only_fields": [
+    {
+      "path": "data.results",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].a",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "3.35",
+        "4.85",
+        "",
+        "8.80",
+        "4.60"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].allAwayTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "托利马体育",
+        "科金博联",
+        "库斯科",
+        "时刻准备",
+        "米拉索尔"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].allHomeTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "大学生体育",
+        "蒙得维的亚国民",
+        "弗拉门戈",
+        "基多体育大学",
+        "拉努斯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].awayTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "托利马",
+        "科金博联",
+        "库斯科",
+        "时刻准备",
+        "米拉索尔"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].awayTeamId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1492,
+        2230,
+        1776,
+        2728,
+        2469
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].d",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2.60",
+        "3.55",
+        "",
+        "5.10",
+        "2.99"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].h",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2.24",
+        "1.56",
+        "",
+        "1.22",
+        "1.73"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].homeTeam",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "大学体育",
+        "蒙国民",
+        "弗拉门戈",
+        "基多体大",
+        "拉努斯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].homeTeamId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1204,
+        633,
+        571,
+        625,
+        1092
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯",
+        "南美解放者杯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].leagueNameAbbr",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "解放者杯",
+        "解放者杯",
+        "解放者杯",
+        "解放者杯",
+        "解放者杯"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2039991,
+        2039990,
+        2039989,
+        2039988,
+        2039987
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchNum",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchNumStr",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "周二007",
+        "周二006",
+        "周二005",
+        "周二004",
+        "周二003"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].matchResultStatus",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].poolStatus",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "Payout",
+        "Payout",
+        "",
+        "Payout",
+        "Payout"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].sectionsNo1",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "1:0",
+        "0:0",
+        "1:2",
+        "1:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].sectionsNo999",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0:0",
+        "1:0",
+        "3:0",
+        "3:2",
+        "1:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.results[].winFlag",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 7,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "D",
+        "H",
+        "",
+        "H",
+        "H"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "ambiguous_fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.endDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.startDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-27"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864634939
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+provider:
+  name: firo
+  base_url: "https://www.firoapi.com"
+  auth:
+    type: rsa_sha256_headers
+    api_key_env: FIRO_API_KEY
+    private_key_env: FIRO_PRIVATE_KEY
+    api_key_header: X-API-Key
+    timestamp_header: X-Timestamp
+    signature_header: X-Signature
+
+requests:
+  - name: firo_sports_lottery_list
+    method: GET
+    path: "/firo/sports-lottery/list"
+    params: {}
+    output: "data/raw/firo_sports_lottery_list.json"
+  - name: firo_sports_lottery_all_list
+    method: GET
+    path: "/firo/sports-lottery/all-list"
+    params:
+      date: "2026-05-27"
+    output: "data/raw/firo_sports_lottery_all_list.json"
+  - name: firo_sports_lottery_odds
+    method: GET
+    path: "/firo/sports-lottery/odds"
+    params:
+      matchId: "2039992"
+    output: "data/raw/firo_sports_lottery_odds.json"
+  - name: firo_football_info
+    method: GET
+    path: "/firo/sports-lottery/football-info"
+    params:
+      matchId: "2039992"
+    output: "data/raw/firo_football_info.json"
+  - name: firo_text_match_results
+    method: GET
+    path: "/firo/text/match-results"
+    params:
+      startDate: "2026-05-27"
+      endDate: "2026-05-27"
+    output: "data/raw/firo_text_match_results.json"
+
+profiling:
+  max_examples: 5

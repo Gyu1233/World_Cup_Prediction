@@ -1,0 +1,32 @@
+inputs:
+  historical_matches: examples/historical_matches.csv
+
+outputs:
+  reports_dir: artifacts/reports
+
+data_quality:
+  enabled: true
+  min_quality_score: 80
+  exclude_critical: true
+  include_market_features: false
+  require_timestamps: false
+  block_on_critical: true
+  allow_leakage_override: false
+  default_source_reliability: 0.6
+  source_score_weight: 0.15
+  filter_training_data: false
+  compare_full_vs_high_quality: false
+  source_reliability:
+    official: 1.0
+    fifa: 0.95
+    club_site: 0.9
+    odds_api: 0.9
+    transfermarkt: 0.8
+    unknown: 0.6
+  timestamp_fields:
+    home_elo: home_elo_timestamp
+    away_elo: away_elo_timestamp
+    odds: odds_timestamp
+    lineup: lineup_timestamp
+    injury: injury_timestamp
+    news: news_timestamp

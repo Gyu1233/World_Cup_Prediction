@@ -1,0 +1,8 @@
+﻿external_match_id,match_id,match_date,home_team,away_team,home_goals,away_goals,result,final_status,source,source_endpoint,fetched_at,raw_payload_path
+2039991,firo_2039991,2026-05-27,大学体育,托利马,0,0,draw,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039990,firo_2039990,2026-05-27,蒙国民,科金博联,1,0,home_win,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039989,firo_2039989,2026-05-27,弗拉门戈,库斯科,3,0,home_win,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039988,firo_2039988,2026-05-27,基多体大,时刻准备,3,2,home_win,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039987,firo_2039987,2026-05-27,拉努斯,米拉索尔,1,0,home_win,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039986,firo_2039986,2026-05-27,圣埃蒂安,尼斯,0,0,draw,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json
+2039985,firo_2039985,2026-05-27,菲尔特,埃森,2,0,home_win,2,firo,/firo/text/match-results,2026-05-27T06:50:34.213039+00:00,data\raw\firo_text_match_results.json

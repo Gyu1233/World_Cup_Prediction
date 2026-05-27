@@ -1,0 +1,20 @@
+inputs:
+  historical_matches: data/normalized/firo/matches.csv
+
+outputs:
+  reports_dir: artifacts/reports
+
+data_quality:
+  enabled: true
+  min_quality_score: 80
+  exclude_critical: true
+  include_market_features: false
+  required_fields: "match_id,match_date,home_team,away_team,kickoff_time,competition,source,source_endpoint,fetched_at,raw_payload_path"
+  require_timestamps: false
+  block_on_critical: false
+  allow_leakage_override: false
+  default_source_reliability: 0.8
+  source_score_weight: 0.15
+  source_reliability:
+    firo: 0.9
+    unknown: 0.6

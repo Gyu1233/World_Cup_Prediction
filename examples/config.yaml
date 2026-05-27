@@ -1,0 +1,18 @@
+inputs:
+  matches: examples/matches.csv
+  predictions: examples/predictions.csv
+  odds: examples/odds.csv
+  results: examples/results.csv
+
+outputs:
+  dir: reports/backtest_v1
+
+bankroll:
+  initial: 10000
+
+betting:
+  min_edge: 0.02
+  min_odds: 1.5
+  min_confidence: 0.5
+  kelly_fraction: 0.25
+  max_stake_pct_per_bet: 0.03

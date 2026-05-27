@@ -1,0 +1,3177 @@
+﻿{
+  "provider": "firo",
+  "input_file": "data\\raw\\firo_sports_lottery_odds.json",
+  "metadata": {
+    "provider": "firo",
+    "request_name": "firo_sports_lottery_odds",
+    "method": "GET",
+    "url": "https://www.firoapi.com/firo/sports-lottery/odds?matchId=2039992",
+    "status_code": 200,
+    "fetched_at": "2026-05-27T06:50:31.705660+00:00",
+    "elapsed_ms": 1306.89,
+    "content_type": "application/json;charset=UTF-8",
+    "raw_output_path": "data\\raw\\firo_sports_lottery_odds.json",
+    "metadata_output_path": "data\\raw\\firo_sports_lottery_odds.json.metadata.json",
+    "error": null
+  },
+  "is_json": true,
+  "top_level_shape": "object",
+  "fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].drawOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].drawOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        550.0,
+        300.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].loseOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].loseOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        80.0,
+        80.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score00Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score00Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        9.0,
+        9.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score01Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score01Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        10.0,
+        10.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score02Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score02Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        20.0,
+        21.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score03Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score03Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        55.0,
+        55.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score04Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score04Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        175.0,
+        175.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score05Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score05Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        650.0,
+        650.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score10Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score10Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        5.75,
+        5.75
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score11Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score11Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6.0,
+        6.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score12Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score12Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        11.0,
+        11.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score13Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score13Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        34.0,
+        34.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score14Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score14Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        120.0,
+        120.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score15Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score15Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        450.0,
+        450.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score20Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score20Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        8.0,
+        8.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score21Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score21Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7.0,
+        7.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score22Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score22Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        14.0,
+        14.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score23Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score23Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        45.0,
+        45.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score24Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score24Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        175.0,
+        175.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score25Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score25Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        550.0,
+        350.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score30Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score30Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        16.0,
+        16.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score31Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score31Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        15.0,
+        15.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score32Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score32Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        29.0,
+        29.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score33Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score33Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        80.0,
+        75.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score40Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score40Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        40.0,
+        40.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score41Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score41Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        40.0,
+        40.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score42Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score42Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        80.0,
+        80.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score50Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score50Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        90.0,
+        90.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score51Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score51Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        120.0,
+        120.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score52Flag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].score52Odds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        250.0,
+        250.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:53:56"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].winOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].winOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        250.0,
+        200.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].awayWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].awayWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.9,
+        4.05,
+        3.9,
+        3.85
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].drawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0,
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].drawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.12,
+        3.12,
+        3.12,
+        3.07
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].homeWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1,
+        1,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].homeWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.81,
+        1.78,
+        1.81,
+        1.84
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "10:37:21",
+        "12:40:59",
+        "13:08:41"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6.75
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        15.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        27.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        8.25
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        5.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4.25
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        45.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        15.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2.8
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].awayWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].awayWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.79,
+        1.76
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].drawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].drawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.3,
+        3.3
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].goalLine",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "-1",
+        "-1"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].homeWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].homeWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.75,
+        3.87
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:08:45"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.matchId",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2039992"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].fiveGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].fiveGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        13.0,
+        13.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].fourGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].fourGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6.1,
+        6.1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].oneGoalFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].oneGoalOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4.0,
+        4.15
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].sevenPlusGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].sevenPlusGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        45.0,
+        45.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].sixGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].sixGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        27.0,
+        27.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].threeGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].threeGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.7,
+        3.6
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].twoGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].twoGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.1,
+        3.1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:39:52"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].zeroGoalsFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].zeroGoalsOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        9.0,
+        9.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864632843
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "entity_summary": {
+    "unknown": 4,
+    "odds": 129,
+    "match": 2,
+    "player": 1
+  },
+  "timing_summary": {
+    "ambiguous": 66,
+    "post_match": 70
+  },
+  "potential_model_features": [],
+  "label_only_fields": [],
+  "ambiguous_fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].drawOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].drawOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        550.0,
+        300.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].loseOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].loseOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        80.0,
+        80.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:53:56"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].winOtherFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.crsOddsList[].winOtherOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        250.0,
+        200.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].awayWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].awayWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.9,
+        4.05,
+        3.9,
+        3.85
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].drawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0,
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].drawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.12,
+        3.12,
+        3.12,
+        3.07
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].homeWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1,
+        1,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].homeWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.81,
+        1.78,
+        1.81,
+        1.84
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27",
+        "2026-05-27",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hadOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 4,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "10:37:21",
+        "12:40:59",
+        "13:08:41"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6.75
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        15.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfAwayFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        27.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        8.25
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        5.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfDrawFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4.25
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullAwayFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullAwayOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        45.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullDrawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullDrawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        15.0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullHomeFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].halfHomeFullHomeOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2.8
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hafuOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].awayWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        -1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].awayWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.79,
+        1.76
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].drawFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].drawOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.3,
+        3.3
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].goalLine",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "-1",
+        "-1"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].homeWinFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].homeWinOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        3.75,
+        3.87
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.hhadOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:08:45"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.matchId",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2039992"
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].oneGoalFlag",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0,
+        1
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].oneGoalOdds",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4.0,
+        4.15
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].updateDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-26",
+        "2026-05-27"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.ttgOddsList[].updateTime",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 2,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "09:23:23",
+        "13:39:52"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864632843
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ]
+}

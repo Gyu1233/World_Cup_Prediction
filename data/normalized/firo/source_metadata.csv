@@ -1,0 +1,6 @@
+﻿source,provider,endpoint,request_name,status_code,fetched_at,content_type,raw_output_path,profile_report_path
+firo,firo,/firo/sports-lottery/list,firo_sports_lottery_list,200,2026-05-27T06:50:28.396805+00:00,application/json;charset=UTF-8,data\raw\firo_sports_lottery_list.json,artifacts\reports\api_profile_firo_sports_lottery_list.md
+firo,firo,/firo/sports-lottery/all-list,firo_sports_lottery_all_list,200,2026-05-27T06:50:30.667146+00:00,application/json;charset=UTF-8,data\raw\firo_sports_lottery_all_list.json,artifacts\reports\api_profile_firo_sports_lottery_all_list.md
+firo,firo,/firo/sports-lottery/odds,firo_sports_lottery_odds,200,2026-05-27T06:50:31.705660+00:00,application/json;charset=UTF-8,data\raw\firo_sports_lottery_odds.json,artifacts\reports\api_profile_firo_sports_lottery_odds.md
+firo,firo,/firo/sports-lottery/football-info,firo_football_info,200,2026-05-27T06:50:33.040217+00:00,application/json;charset=UTF-8,data\raw\firo_football_info.json,artifacts\reports\api_profile_firo_football_info.md
+firo,firo,/firo/text/match-results,firo_text_match_results,200,2026-05-27T06:50:34.213039+00:00,application/json;charset=UTF-8,data\raw\firo_text_match_results.json,artifacts\reports\api_profile_firo_text_match_results.md

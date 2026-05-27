@@ -1,0 +1,2756 @@
+﻿{
+  "provider": "firo",
+  "input_file": "data\\raw\\firo_football_info.json",
+  "metadata": {
+    "provider": "firo",
+    "request_name": "firo_football_info",
+    "method": "GET",
+    "url": "https://www.firoapi.com/firo/sports-lottery/football-info?matchId=2039992",
+    "status_code": 200,
+    "fetched_at": "2026-05-27T06:50:33.040217+00:00",
+    "elapsed_ms": 1145.362,
+    "content_type": "application/json;charset=UTF-8",
+    "raw_output_path": "data\\raw\\firo_football_info.json",
+    "metadata_output_path": "data\\raw\\firo_football_info.json.metadata.json",
+    "error": null
+  },
+  "is_json": true,
+  "top_level_shape": "object",
+  "fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAvgGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.4
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAvgLossGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0.9
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayScoreRatio",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "60"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        10
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamAvgGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.3
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamAvgLossGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.3
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeScoreRatio",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "47"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.futureDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.drawRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.draws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.lossRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.losses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.netGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.totalGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.totalLossGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.totalMatches",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.winRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.wins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.historyDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isInjured",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true,
+        true,
+        true
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isSuspended",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].jerseyNumber",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9",
+        "5",
+        "12"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].playerName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "E·兰基亚",
+        "Luiz Felipe",
+        "伊利亚斯 查库尔"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].position",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "前锋",
+        "后卫",
+        "前锋"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].teamType",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "home",
+        "away",
+        "away"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.matchId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2039992
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].appearances",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        5,
+        11,
+        13,
+        6,
+        12
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].assists",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1,
+        3,
+        4,
+        1,
+        0
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].goals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2,
+        1,
+        1,
+        0,
+        9
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].isInjured",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].isSuspended",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].jerseyNumber",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9",
+        "14",
+        "18",
+        "6",
+        "7"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].playerName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "E·兰基亚",
+        "J. Mateta",
+        "镰田大地",
+        "格伊",
+        "萨尔"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].position",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "前锋",
+        "前锋",
+        "中场",
+        "后卫",
+        "前锋"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].starts",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1,
+        8,
+        10,
+        5,
+        11
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].substitutes",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "inferred_entity": "lineup",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].teamType",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "home",
+        "home",
+        "home",
+        "home",
+        "home"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "pre_match",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamTotalGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        28
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamTotalLossGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        18
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "50%"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        10
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamTotalGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        26
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamTotalLossGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        25
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "post_match",
+      "model_usage": "evaluation_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "35%"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].awayTeamName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "水晶宫",
+        "水晶宫",
+        "阿森纳",
+        "埃弗顿",
+        "西汉姆联"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].fullScore",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2:2",
+        "3:0",
+        "1:2",
+        "2:2",
+        "0:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].halfScore",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "1:1",
+        "2:0",
+        "0:1",
+        "1:1",
+        "0:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].homeTeamName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "布伦特",
+        "伯恩茅斯",
+        "水晶宫",
+        "水晶宫",
+        "水晶宫"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].matchDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-17",
+        "2026-05-03",
+        "2026-05-24",
+        "2026-05-10",
+        "2026-04-21"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].tournamentName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "英超",
+        "英超",
+        "英超",
+        "英超",
+        "英超"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].winner",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "draw",
+        "home",
+        "",
+        "draw",
+        "draw"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayPoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "4"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "33%"
+      ],
+      "inferred_entity": "team",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamTotalPoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "13"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamTotalRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "5"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamTotalWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "67%"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomePoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "4"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomeRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "24"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomeWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "33%"
+      ],
+      "inferred_entity": "team",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamTotalPoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "10"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamTotalRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "10"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamTotalWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "50%"
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "pre_match",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864633777
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "entity_summary": {
+    "unknown": 12,
+    "result": 26,
+    "standing": 13,
+    "odds": 13,
+    "injury": 8,
+    "match": 2,
+    "player": 12,
+    "lineup": 1,
+    "team": 2
+  },
+  "timing_summary": {
+    "ambiguous": 37,
+    "post_match": 32,
+    "pre_match": 20
+  },
+  "potential_model_features": [
+    {
+      "path": "data.feature.awayTeamAwayDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        10
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isInjured",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true,
+        true,
+        true
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isSuspended",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].jerseyNumber",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9",
+        "5",
+        "12"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].playerName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "E·兰基亚",
+        "Luiz Felipe",
+        "伊利亚斯 查库尔"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].position",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "前锋",
+        "后卫",
+        "前锋"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].teamType",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "home",
+        "away",
+        "away"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].substitutes",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "inferred_entity": "lineup",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayPoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "4"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.awayTeamAwayWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "33%"
+      ],
+      "inferred_entity": "team",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomePoints",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "4"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomeRank",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "24"
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables.homeTeamHomeWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "33%"
+      ],
+      "inferred_entity": "team",
+      "inferred_timing": "pre_match",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "label_only_fields": [
+    {
+      "path": "data.feature.awayTeamAvgGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.4
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAvgLossGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0.9
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.awayTeamAwayScoreRatio",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "60"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamAvgGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.3
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamAvgLossGoals",
+      "observed_types": [
+        "number"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1.3
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature.homeTeamHomeScoreRatio",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "47"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.netGoals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].goals",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2,
+        1,
+        1,
+        0,
+        9
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "50%"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.awayTeamWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        10
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamDraws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamLosses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        6
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamWinRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "35%"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.result.homeTeamWins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        7
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].awayTeamName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "水晶宫",
+        "水晶宫",
+        "阿森纳",
+        "埃弗顿",
+        "西汉姆联"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].fullScore",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2:2",
+        "3:0",
+        "1:2",
+        "2:2",
+        "0:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].halfScore",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "1:1",
+        "2:0",
+        "0:1",
+        "1:1",
+        "0:0"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].homeTeamName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "布伦特",
+        "伯恩茅斯",
+        "水晶宫",
+        "水晶宫",
+        "水晶宫"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].matchDate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "2026-05-17",
+        "2026-05-03",
+        "2026-05-24",
+        "2026-05-10",
+        "2026-04-21"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].tournamentName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "英超",
+        "英超",
+        "英超",
+        "英超",
+        "英超"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.resultDetails[].winner",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 41,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "draw",
+        "home",
+        "",
+        "draw",
+        "draw"
+      ],
+      "inferred_entity": "result",
+      "inferred_timing": "post_match",
+      "model_usage": "label_only",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ],
+  "ambiguous_fields": [
+    {
+      "path": "$",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "code",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        200
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.feature",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.futureDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.drawRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.draws",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.lossRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.losses",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.totalMatches",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "odds",
+      "inferred_timing": "ambiguous",
+      "model_usage": "market_probability",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.winRate",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "0%"
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.history.wins",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        0
+      ],
+      "inferred_entity": "standing",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.historyDetails",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isInjured",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true,
+        true,
+        true
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].isSuspended",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].jerseyNumber",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9",
+        "5",
+        "12"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].playerName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "E·兰基亚",
+        "Luiz Felipe",
+        "伊利亚斯 查库尔"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.injuries[].position",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 3,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "前锋",
+        "后卫",
+        "前锋"
+      ],
+      "inferred_entity": "injury",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.matchId",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        2039992
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players",
+      "observed_types": [
+        "array"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[]",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].appearances",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        5,
+        11,
+        13,
+        6,
+        12
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].assists",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1,
+        3,
+        4,
+        1,
+        0
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].isInjured",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].isSuspended",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].jerseyNumber",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "9",
+        "14",
+        "18",
+        "6",
+        "7"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].playerName",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "E·兰基亚",
+        "J. Mateta",
+        "镰田大地",
+        "格伊",
+        "萨尔"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].position",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "前锋",
+        "前锋",
+        "中场",
+        "后卫",
+        "前锋"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].starts",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1,
+        8,
+        10,
+        5,
+        11
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.players[].substitutes",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 32,
+      "missing_or_null_count": 0,
+      "example_values": [
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "inferred_entity": "lineup",
+      "inferred_timing": "ambiguous",
+      "model_usage": "feature_candidate",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "data.tables",
+      "observed_types": [
+        "object"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "message",
+      "observed_types": [
+        "string"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        "操作成功"
+      ],
+      "inferred_entity": "player",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "success",
+      "observed_types": [
+        "boolean"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        true
+      ],
+      "inferred_entity": "unknown",
+      "inferred_timing": "ambiguous",
+      "model_usage": "exclude_until_verified",
+      "notes": "Initial rule-based classification; verify before using in models."
+    },
+    {
+      "path": "timestamp",
+      "observed_types": [
+        "integer"
+      ],
+      "occurrence_count": 1,
+      "missing_or_null_count": 0,
+      "example_values": [
+        1779864633777
+      ],
+      "inferred_entity": "match",
+      "inferred_timing": "ambiguous",
+      "model_usage": "metadata",
+      "notes": "Initial rule-based classification; verify before using in models."
+    }
+  ]
+}
